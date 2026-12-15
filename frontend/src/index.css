@@ -1,0 +1,73 @@
+
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #e5e5e5;
+  background: #090909;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Product action buttons */
+
+.product-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.comment-button,
+.review-button {
+  flex: 1;
+  padding: 11px 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.comment-button {
+  background: #2563eb;
+  color: white;
+}
+
+.comment-button:hover {
+  background: #1d4ed8;
+}
+
+.review-button {
+  background: #7c3aed;
+  color: white;
+}
+
+.review-button:hover {
+  background: #6d28d9;
+}
+
+.comment-button:hover,
+.review-button:hover {
+  transform: translateY(-2px);
+}
